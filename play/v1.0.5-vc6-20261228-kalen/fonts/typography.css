@@ -1,0 +1,24 @@
+/* Local game fonts. Licenses are shipped beside the font files. */
+@font-face{font-family:"SS Sans";src:url("SourceSans3.ttf") format("truetype");font-style:normal;font-weight:200 900;font-display:swap}
+@font-face{font-family:"SS Serif";src:url("Lora.ttf") format("truetype");font-style:normal;font-weight:400 700;font-display:swap}
+@font-face{font-family:"SS Sans East";src:url("CJK-Interface.woff2") format("woff2");font-style:normal;font-weight:500;font-display:swap}
+@font-face{font-family:"SS Serif East";src:url("CJK-Story.woff2") format("woff2");font-style:normal;font-weight:600;font-display:swap}
+:root{
+  --ui-font:"SS Sans","SS Sans East",system-ui,"Noto Sans CJK SC","Noto Sans JP","Noto Sans KR",sans-serif;
+  --story-font:"SS Serif","SS Serif East",Georgia,"Noto Serif CJK SC","Noto Serif JP","Noto Serif KR",serif;
+}
+html[data-lang] body:not(.retro),html body:not(.retro) :is(button,select,input,textarea){font-family:var(--ui-font)}
+html body:not(.retro) #topbar,html body:not(.retro) .prep-head,html body:not(.retro) .cm-root .cm-hud{font-family:var(--ui-font);font-variant-numeric:tabular-nums}
+html body:not(.retro) #topbar #ch-title {font-family:var(--ui-font);font-weight:750;letter-spacing:.012em}
+html body:not(.retro) .cm-root .cm-title .txt .cm-name,
+html body:not(.retro) .cm-root .cm-cap.narr,
+html body:not(.retro) .part-card .pc-b,
+html body:not(.retro) .ph-title h2,
+html body:not(.retro) #cb-title{font-family:var(--story-font)}
+html body:not(.retro) .cm-root .cm-cap.fs.narr{font-weight:500;letter-spacing:.009em}
+html body:not(.retro) .cm-root .cm-cap.fs.say,
+html body:not(.retro) .cm-root .cm-cap.fs.think,
+html body:not(.retro) .cm-root .cm-cap.fs .who{font-family:var(--ui-font)}
+html body:not(.retro) .cm-root .cm-cap.fs.say,html body:not(.retro) .cm-root .cm-cap.fs.think{font-weight:500}
+html body:not(.retro) .cm-root .cm-cap.fs .who{letter-spacing:.02em;font-weight:700}
+html body:not(.retro) .cm-root .cm-title .txt .cm-name{font-weight:700}
